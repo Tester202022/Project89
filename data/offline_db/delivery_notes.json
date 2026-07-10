@@ -1,0 +1,2380 @@
+[
+  {
+    "items": [
+      {
+        "unitsPerPackage": 50,
+        "unitPrice": 9.22,
+        "quantity": 363,
+        "productId": "MyIg9qlVAVId50wx5TQ5",
+        "productName": "BV BRANCA(15X20X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "billingType": "pacote"
+      },
+      {
+        "unitPrice": 23.82,
+        "quantity": 226,
+        "unitsPerPackage": 50,
+        "billingType": "pacote",
+        "productName": "BV BRANCA(30X40X0,80) APAIXONAR ((PRETO E VERMELHO))",
+        "productId": "uNBmsWA7NOlFJ1r0fQch"
+      },
+      {
+        "unitsPerPackage": 50,
+        "quantity": 268,
+        "unitPrice": 10.73,
+        "productId": "WIfExPxLGdADSslWEHOP",
+        "billingType": "pacote",
+        "productName": "BV PRETA(20X30X0,80) GRATIDÃO-T (DOURADA)"
+      },
+      {
+        "unitPrice": 10.73,
+        "quantity": 299,
+        "unitsPerPackage": 50,
+        "billingType": "pacote",
+        "productName": "BV TIFFANY(20X30X0,80) GRATIDÃO-T ((PRETO))",
+        "productId": "9TYuCXXgf5X2fK9ATS25"
+      },
+      {
+        "unitsPerPackage": 50,
+        "unitPrice": 9.22,
+        "quantity": 346,
+        "productId": "hNRBFD0Sl7o0bdSWsD7r",
+        "billingType": "pacote",
+        "productName": "BV PINK NEON(15X20X0,80) AQUI DENTRO ((PRETO))"
+      },
+      {
+        "unitsPerPackage": 50,
+        "quantity": 365,
+        "unitPrice": 9.22,
+        "productId": "ESqc9f59P253KJou37fd",
+        "productName": "BV BRANCA(15X20X0,80) APAIXONAR ((PRETO E VERMELHO))",
+        "billingType": "pacote"
+      },
+      {
+        "quantity": 216,
+        "unitPrice": 23.82,
+        "unitsPerPackage": 50,
+        "billingType": "pacote",
+        "productName": "BV BRANCA(30X40X0,80) GRATIDÃO-FLORK ((PRETO E ROSA))",
+        "productId": "Ogouyur9drctzaGfZuCu"
+      },
+      {
+        "unitsPerPackage": 50,
+        "unitPrice": 17.37,
+        "quantity": 230,
+        "productId": "E08EbbhRVLT0grrVeozL",
+        "billingType": "pacote",
+        "productName": "BV PINK NEON(25X35X0,80) GRATIDÃO-T ((PRETO))"
+      },
+      {
+        "productId": "m1BrkHE8gtlPI9A6WJD2",
+        "productName": "BV PINK NEON(20X30X0,80) AQUI DENTRO ((PRETO))",
+        "billingType": "pacote",
+        "unitsPerPackage": 50,
+        "quantity": 426,
+        "unitPrice": 10.73
+      },
+      {
+        "unitsPerPackage": 50,
+        "unitPrice": 23.82,
+        "quantity": 200,
+        "productId": "gvmr1pYHkj2xogsECyKs",
+        "productName": "BV BRANCA(30X40X0,80) OBRIGADO ((PRETO E ROSA))",
+        "billingType": "pacote"
+      },
+      {
+        "unitsPerPackage": 50,
+        "quantity": 205,
+        "unitPrice": 23.82,
+        "productId": "HA582j0KffomrrSx3xwE",
+        "billingType": "pacote",
+        "productName": "BV BRANCA(30X40X0,80) COM CARINHO ((PRETO E ROSA))"
+      },
+      {
+        "unitsPerPackage": 50,
+        "unitPrice": 17.37,
+        "quantity": 210,
+        "productId": "LfuakDwBaXvRoIyjF0Kv",
+        "billingType": "pacote",
+        "productName": "BV BRANCA(25X35X0,80) AMEI COMPREI ((PRETO E VERMELHO))"
+      },
+      {
+        "quantity": 534,
+        "unitPrice": 9.22,
+        "unitsPerPackage": 50,
+        "productName": "BV BRANCA(15X20X0,80) GRATIDÃO-FLORK ((PRETO E ROSA))",
+        "billingType": "pacote",
+        "productId": "7vFJ1bdOmDrPNsFvJQq0"
+      }
+    ],
+    "isCustomSequence": true,
+    "totalValue": 53298.99,
+    "clientName": "KDU EMBALAGEM",
+    "deliveryCode": "2376",
+    "deliverySeq": 2376,
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "orderId": "2147483647-5",
+    "date": "2026-07-01T11:20:59.967Z",
+    "gestaoClickId": "381038373",
+    "id": "WrNwtvioO1C7XuKqEdcb"
+  },
+  {
+    "deliveryCode": "2375",
+    "gestaoClickId": "379846336",
+    "items": [
+      {
+        "unitPrice": 22,
+        "productId": "b29RSE8BGPRWFfFwLYb4",
+        "productName": "BV BRANCA (30X40X0,10) LISA  (TRATADA )",
+        "billingType": "kg",
+        "quantity": 113.4
+      },
+      {
+        "quantity": 217.15,
+        "billingType": "kg",
+        "productName": "SACO BD CRISTAL (42X135X0,6) LISO BRILHOSO  (TRATADO)",
+        "productId": "pZBnHg1VEAc005HjeRSb",
+        "unitPrice": 22
+      },
+      {
+        "unitPrice": 22,
+        "productId": "BFHWIPxbNTCRwKuwbnUB",
+        "productName": "SACO BD CRISTAL (50X74X0,6) LISO BRILHOSO (TRATADO )",
+        "quantity": 231.89,
+        "billingType": "kg"
+      },
+      {
+        "productId": "W35dUjnCtdAUikAkY1lF",
+        "unitPrice": 22,
+        "quantity": 200,
+        "billingType": "kg",
+        "productName": "SACO BD CRISTAL (31X60X0,06) LISO BRILHOSO  (TRATADO )"
+      }
+    ],
+    "clientName": "SOUZA COMPANY",
+    "clientId": "ZZXcJFkb2fudOfM4bmfs",
+    "date": "2026-06-25T14:07:50.200Z",
+    "orderId": "2147483647-25",
+    "deliverySeq": 2375,
+    "totalValue": 16773.68,
+    "isCustomSequence": true,
+    "id": "f0GyaVi0Zdpy1yB9ccTx"
+  },
+  {
+    "totalValue": 36506.579999999994,
+    "status": "active",
+    "orderId": "2147483647-5",
+    "date": "2026-06-23T16:13:37.885Z",
+    "items": [
+      {
+        "productName": "BV BRANCA(15X20X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "unitPrice": 9.22,
+        "quantity": 360,
+        "productId": "MyIg9qlVAVId50wx5TQ5",
+        "unitsPerPackage": 50,
+        "billingType": "pacote"
+      },
+      {
+        "productName": "BV BRANCA(15X20X0,80) COM CARINHO (PRETO E ROSA)",
+        "quantity": 537,
+        "unitPrice": 9.22,
+        "productId": "KTZjCTVk6Ha1mVmbsXoR",
+        "billingType": "pacote",
+        "unitsPerPackage": 50
+      },
+      {
+        "quantity": 241,
+        "unitPrice": 17.37,
+        "productId": "QD2ByLTktWsLU4eLjkfG",
+        "productName": "BV TRANSPARENTE(25X35X0,80) AQUI DENTRO ((PRETO))"
+      },
+      {
+        "unitPrice": 17.37,
+        "quantity": 245,
+        "productName": "BV PINK NEON(25X35X0,80) AQUI DENTRO ((PRETO))",
+        "productId": "jQeqmObq0NkSzYjR2p1K"
+      },
+      {
+        "unitPrice": 23.82,
+        "quantity": 204,
+        "productName": "BV BRANCA(30X40X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "productId": "eH5ylPXdwB07PeSe6POG"
+      },
+      {
+        "productId": "gvmr1pYHkj2xogsECyKs",
+        "productName": "BV BRANCA(30X40X0,80) OBRIGADO ((PRETO E ROSA))",
+        "quantity": 193,
+        "unitPrice": 23.82
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,80) ALÉM DE LINDA ((PRETO E ROSA))",
+        "productId": "tUqi1f5NaVnnTA43s8cI",
+        "unitPrice": 23.82,
+        "quantity": 204
+      },
+      {
+        "productName": "BV PINK NEON(25X35X0,80) GRATIDÃO-T ((PRETO))",
+        "productId": "delitem-1781876203481",
+        "unitPrice": 23.82,
+        "quantity": 230
+      }
+    ],
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "mergedFrom": [
+      "5lQOOwtb1f0AVdaqxLNy",
+      "SIlb7fKVuxjwBU70m793"
+    ],
+    "deliveryCode": "593125196",
+    "correctedAt": "2026-06-23T19:01:50.865Z",
+    "gestaoClickId": "379441453",
+    "isUnified": true,
+    "clientName": "KDU EMBALAGEM",
+    "id": "EUQAmEQQQZez8OgHhapN"
+  },
+  {
+    "isCustomSequence": true,
+    "orderId": "2147483647-5",
+    "date": "2026-06-23T16:12:52.607Z",
+    "gestaoClickId": "379441203",
+    "mergedIntoCode": "2366",
+    "deliverySeq": 2365,
+    "totalValue": 8298,
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "deliveryCode": "2365",
+    "mergedInto": "EUQAmEQQQZez8OgHhapN",
+    "items": [
+      {
+        "unitPrice": 9.22,
+        "productId": "MyIg9qlVAVId50wx5TQ5",
+        "billingType": "pacote",
+        "productName": "BV BRANCA(15X20X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "unitsPerPackage": 50,
+        "quantity": 363
+      },
+      {
+        "billingType": "pacote",
+        "productName": "BV BRANCA(15X20X0,80) COM CARINHO (PRETO E ROSA)",
+        "unitsPerPackage": 50,
+        "quantity": 537,
+        "unitPrice": 9.22,
+        "productId": "KTZjCTVk6Ha1mVmbsXoR"
+      }
+    ],
+    "clientName": "KDU EMBALAGEM",
+    "status": "suspended",
+    "id": "5lQOOwtb1f0AVdaqxLNy"
+  },
+  {
+    "clientId": "0LeBNJGWcLCEhW9jGdy5",
+    "totalValue": 7267.26,
+    "deliveryCode": "2362",
+    "correctedAt": "2026-06-22T19:29:11.644Z",
+    "date": "2026-06-22T18:45:44.057Z",
+    "deliverySeq": 2362,
+    "isCustomSequence": true,
+    "orderId": "2147483647-19",
+    "clientName": "SPEC SQUEEZE IND.",
+    "items": [
+      {
+        "quantity": 6006,
+        "unitsPerPackage": 50,
+        "productId": "H7BRhtD3qA7c9JWhctqb",
+        "productName": "SACO BRANCA REC(70X130X0,70) LISO (LISO)",
+        "unitPrice": 1.21,
+        "billingType": "pacote"
+      }
+    ],
+    "gestaoClickId": "379245893",
+    "id": "q5B30Z6Vaq7dVZOgX23R"
+  },
+  {
+    "deliveryCode": "2359",
+    "orderId": "177642810",
+    "deliverySeq": 2359,
+    "isCustomSequence": true,
+    "date": "2026-06-20T12:33:55.304Z",
+    "items": [
+      {
+        "unitPrice": 0.69,
+        "productName": "BV AMARELA(30X45X0,11) VERSÁTIL ((PRETO))",
+        "quantity": 3000,
+        "productId": "3EPl5nIEB0E2d3mNK9tJ",
+        "billingType": "unidade"
+      }
+    ],
+    "gestaoClickId": "378828824",
+    "clientId": "cbFe18xdTOt3WFKubiPT",
+    "clientName": "VERSATIL MODA (ANDRAVI JEANS)",
+    "totalValue": 2070,
+    "id": "yqdj3891ZUoK8e7KgNhs"
+  },
+  {
+    "totalValue": 13390,
+    "orderId": "2147483647-14",
+    "correctedAt": "2026-06-19T14:52:06.559Z",
+    "clientId": "l6HidjJoH0o74I5fcYWi",
+    "deliveryCode": "2357",
+    "items": [
+      {
+        "billingType": "kg",
+        "quantity": 89,
+        "unitPrice": 10,
+        "productId": "JqCA1WmTaWAY9gxrXY1o",
+        "productName": "BV REC PRETO(40X50X0,10) PRETO LISO (RECICLADO)"
+      },
+      {
+        "productName": "BV REC PRETO(30X40X0,10) LISO RECICLADO (PRETO)",
+        "productId": "KHyqUAEVNpqtIOfdOW8a",
+        "unitPrice": 10,
+        "billingType": "kg",
+        "quantity": 1250
+      }
+    ],
+    "gestaoClickId": "378616425",
+    "deliverySeq": 2357,
+    "isCustomSequence": true,
+    "clientName": "SGCL EMBALAGENS (GILVAN)",
+    "date": "2026-06-19T14:51:38.733Z",
+    "id": "wSGCUzwkFY1nc0fmauO0"
+  },
+  {
+    "deliveryCode": "2356",
+    "mergedInto": "EUQAmEQQQZez8OgHhapN",
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "status": "suspended",
+    "clientName": "KDU EMBALAGEM",
+    "items": [
+      {
+        "productId": "QD2ByLTktWsLU4eLjkfG",
+        "quantity": 241,
+        "productName": "BV TRANSPARENTE(25X35X0,80) AQUI DENTRO ((PRETO))",
+        "unitPrice": 17.37
+      },
+      {
+        "quantity": 245,
+        "productId": "jQeqmObq0NkSzYjR2p1K",
+        "productName": "BV PINK NEON(25X35X0,80) AQUI DENTRO ((PRETO))",
+        "unitPrice": 17.37
+      },
+      {
+        "quantity": 204,
+        "productId": "eH5ylPXdwB07PeSe6POG",
+        "productName": "BV BRANCA(30X40X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "unitPrice": 23.82
+      },
+      {
+        "productId": "E08EbbhRVLT0grrVeozL",
+        "quantity": 250,
+        "productName": "BV PINK NEON(25X35X0,80) GRATIDÃO-T ((PRETO))",
+        "unitPrice": 17.37
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,80) OBRIGADO ((PRETO E ROSA))",
+        "unitPrice": 23.82,
+        "productId": "gvmr1pYHkj2xogsECyKs",
+        "quantity": 193
+      },
+      {
+        "unitPrice": 23.82,
+        "productName": "BV BRANCA(30X40X0,80) ALÉM DE LINDA ((PRETO E ROSA))",
+        "productId": "tUqi1f5NaVnnTA43s8cI",
+        "quantity": 204
+      },
+      {
+        "unitPrice": 23.82,
+        "productName": "BV PINK NEON(25X35X0,80) GRATIDÃO-T ((PRETO))",
+        "quantity": 230,
+        "productId": "delitem-1781876203481"
+      }
+    ],
+    "orderId": "2147483647-5",
+    "date": "2026-06-19T13:35:23.613Z",
+    "gestaoClickId": "378583369",
+    "isCustomSequence": true,
+    "totalValue": 32578.739999999998,
+    "correctedAt": "2026-06-19T13:38:35.047Z",
+    "deliverySeq": 2356,
+    "mergedIntoCode": "2366",
+    "id": "SIlb7fKVuxjwBU70m793"
+  },
+  {
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "deliveryCode": "782209145",
+    "totalValue": 26926.7,
+    "orderId": "2147483647-5",
+    "clientName": "KDU EMBALAGEM",
+    "date": "2026-06-17T14:38:27.331Z",
+    "items": [
+      {
+        "productName": "BV PINK NEON(30X40X0,80) GRATIDÃO-T ((PRETO))",
+        "productId": "S9fvVKyKW9Ch7JibGkch",
+        "billingType": "pacote",
+        "quantity": 203,
+        "unitPrice": 23.82,
+        "unitsPerPackage": 50
+      },
+      {
+        "unitsPerPackage": 50,
+        "productId": "9gsN6gxfPFjzx2vdqAw5",
+        "productName": "BV PINK NEON(30X40X0,80) TÃO NOSSO ((PRETO))",
+        "quantity": 219,
+        "billingType": "pacote",
+        "unitPrice": 23.82
+      },
+      {
+        "productId": "Xp4GprmY1iJWc74M2ISh",
+        "productName": "BV PINK NEON(20X30X0,80) TÃO NOSSO ((PRETO))",
+        "billingType": "pacote",
+        "quantity": 302,
+        "unitPrice": 10.73,
+        "unitsPerPackage": 50
+      },
+      {
+        "productId": "ycRp4f4jbcTq3Xt2aXcU",
+        "productName": "BV ROSA CLARO(15X20X0,80) GRATIDÃO-T ((PRETO))",
+        "quantity": 20,
+        "unitPrice": 9.22,
+        "billingType": "pacote",
+        "unitsPerPackage": 50
+      },
+      {
+        "unitsPerPackage": 50,
+        "productName": "BV PINK NEON(30X40X0,80) AQUI DENTRO ((PRETO))",
+        "productId": "bWAHV93Co1iDukiINSyf",
+        "billingType": "pacote",
+        "unitPrice": 23.82,
+        "quantity": 203
+      },
+      {
+        "productName": "BV ROSA CLARO(30X40X0,80) GRATIDÃO-T ((PRETO))",
+        "productId": "rtYeTFYI7h0DT1yZKhTk",
+        "billingType": "pacote",
+        "quantity": 222,
+        "unitPrice": 23.82,
+        "unitsPerPackage": 50
+      },
+      {
+        "unitsPerPackage": 50,
+        "productName": "BV PINK NEON(20X30X0,80) GRATIDÃO-T ((PRETO))",
+        "productId": "u3Ye7djAIC53yLpiwTAx",
+        "billingType": "pacote",
+        "quantity": 310,
+        "unitPrice": 10.73
+      }
+    ],
+    "gestaoClickId": "378084178",
+    "deliverySeq": 2,
+    "id": "1YcfxVIqGWh1Nxc8ow4J"
+  },
+  {
+    "deliveryCode": "1776427871",
+    "clientId": "hNKFJ213kXxmpzvnqF5c",
+    "orderId": "177642787",
+    "correctedAt": "2026-06-17T15:25:30.652Z",
+    "totalValue": 18963,
+    "date": "2026-06-17T14:06:20.830Z",
+    "clientName": "4FOOD",
+    "deliverySeq": 1,
+    "items": [
+      {
+        "productId": "O06eAI9RSs6b9N3yW4cI",
+        "productName": "BV BRANCA (40X50X0,10) (FLORK GRATIDAO- CONFIANCA  (PRETO E ROSA )",
+        "quantity": 6300,
+        "unitPrice": 0.8
+      },
+      {
+        "productId": "Px2hBRljMxzdnI5eqTuO",
+        "productName": "BV BRANCA(30X40X0,10) (FLORK GRATIDAO- CONFIANCA) (PRETO E ROSA )",
+        "quantity": 10300,
+        "unitPrice": 0.54
+      },
+      {
+        "productId": "dLazx71vcCoOFFLojbKf",
+        "productName": "BV BRANCA (20X30X0,10) FLORK GRATIDAO -CONFIANCA  (PRETO E ROSA )",
+        "quantity": 14000,
+        "unitPrice": 0.27
+      },
+      {
+        "productName": "BV BRANCA(15X20X0,10) (FLORK GRATIDAO -CONFIANCA)  (ROSA E PRETO )",
+        "productId": "lj6hQTTwYeCCAnirHWYH",
+        "unitPrice": 0.18,
+        "quantity": 25450
+      }
+    ],
+    "gestaoClickId": "378070776",
+    "id": "pppuWgh6PW19MsUvHnPE"
+  },
+  {
+    "clientName": "Finder Industria",
+    "date": "2026-06-17T11:57:44.570Z",
+    "gestaoClickId": "378019805",
+    "items": [
+      {
+        "productName": "SACO CRISTAL(40X50X0,18) BANDEJA (SOLO) (FINDER) (AZUL)",
+        "productId": "XNRW76JyOXBFkZADVpAd",
+        "billingType": "unidade",
+        "quantity": 3463,
+        "unitPrice": 1.51
+      }
+    ],
+    "deliverySeq": 1,
+    "clientId": "8eMZeGY9Q6f3ghgzu2zY",
+    "deliveryCode": "2147483647131",
+    "totalValue": 5229.13,
+    "orderId": "2147483647-13",
+    "id": "87Vj3iGorNEQZ8yt7mlb"
+  },
+  {
+    "deliveryCode": "214748364751",
+    "orderId": "2147483647-5",
+    "date": "2026-06-15T15:09:18.924Z",
+    "gestaoClickId": "377585173",
+    "clientId": "CXTS9RRpvPs60kxstGHO",
+    "totalValue": 55173.69,
+    "clientName": "KDU EMBALAGEM",
+    "correctedAt": "2026-06-15T15:43:12.864Z",
+    "items": [
+      {
+        "productId": "gaYenR5GyIImYd5dafML",
+        "quantity": 204,
+        "productName": "BV BRANCA(25X35X0,80) AQUI DENTRO ((PRETO))",
+        "unitPrice": 17.37
+      },
+      {
+        "productName": "BV TRANSPARENTE(20X30X0,80) GRATIDÃO-T ((PRETO))",
+        "unitPrice": 10.73,
+        "productId": "kVAOjwNQYsUv7WudNDdO",
+        "quantity": 325
+      },
+      {
+        "unitPrice": 10.73,
+        "productName": "BV BRANCA(20X30X0,80) GRATIDÃO-T ((PRETO))",
+        "quantity": 221,
+        "productId": "ej3Knbdp89s8AOS2Ftam"
+      },
+      {
+        "productName": "BV BRANCA(20X30X0,80) AMEI COMPREI ((PRETO E VERMELHO))",
+        "unitPrice": 10.73,
+        "productId": "koUzLsf2falJKupZyf7I",
+        "quantity": 218
+      },
+      {
+        "quantity": 365,
+        "productId": "JkpRek9wTe0KHRviJ56V",
+        "unitPrice": 9.22,
+        "productName": "BV ROSE(15X20X0,80) AQUI DENTRO ((PRETO))"
+      },
+      {
+        "unitPrice": 9.22,
+        "productName": "BV ROSA CLARO(15X20X0,80) GRATIDÃO-T ((PRETO))",
+        "quantity": 335,
+        "productId": "ycRp4f4jbcTq3Xt2aXcU"
+      },
+      {
+        "quantity": 325,
+        "productId": "kVAOjwNQYsUv7WudNDdO",
+        "unitPrice": 10.73,
+        "productName": "BV TRANSPARENTE(20X30X0,80) GRATIDÃO-T ((PRETO))"
+      },
+      {
+        "productId": "WrDBulnYfkj1hRN9n54J",
+        "quantity": 363,
+        "productName": "BV BRANCA(15X20X0,80) AQUI DENTRO ((PRETO))",
+        "unitPrice": 9.22
+      },
+      {
+        "quantity": 401,
+        "productId": "tszja6Ahdb9fAEdPViXl",
+        "unitPrice": 9.22,
+        "productName": "BV BRANCA(15X20X0,80) ALEM DE LINDA ((PRETO E ROSA))"
+      },
+      {
+        "productName": "BV BRANCA(20X30X0,80) OBRIGADO ((PRETO E ROSA))",
+        "unitPrice": 10.73,
+        "productId": "eoP3BSqiVg9EC4oJ28Jl",
+        "quantity": 313
+      },
+      {
+        "quantity": 334,
+        "productId": "oMkK7R1cx0M1MYQQUQya",
+        "unitPrice": 10.73,
+        "productName": "BV BRANCA(20X30X0,80) ALÉM DE LINDA ((PRETO E ROSA))"
+      },
+      {
+        "unitPrice": 17.37,
+        "productName": "BV ROSA CLARO(25X35X0,80) GRATIDÃO-T ((PRETO))",
+        "quantity": 318,
+        "productId": "olCbaPpBNHcpyh8hxlyv"
+      },
+      {
+        "quantity": 381,
+        "productId": "52x6C45GjY69qoPWPxni",
+        "unitPrice": 10.73,
+        "productName": "BV ROSA CLARO(20X30X0,80) GRATIDÃO-T ((PRETO))"
+      },
+      {
+        "quantity": 398,
+        "productId": "oSImtNuqehQ2XT0CYxf6",
+        "unitPrice": 9.22,
+        "productName": "BV BRANCA(15X20X0,80) OBRIGADO ((PRETO E ROSA))"
+      },
+      {
+        "unitPrice": 9.22,
+        "productName": "BV ROSA CLARO(15X20X0,80) NADA TÃO NOSSO ((PRETO))",
+        "quantity": 675,
+        "productId": "W3Va2S81MbSIcbuFPin1"
+      }
+    ],
+    "deliverySeq": 1,
+    "id": "upOtwOEHEA2TGN5HWIAo"
+  },
+  {
+    "clientName": "FAST MIX (DALPACK COMERCIO)",
+    "totalValue": 20451,
+    "deliverySeq": 1,
+    "items": [
+      {
+        "quantity": 278,
+        "billingType": "pacote",
+        "productName": "BV ROSA ESCURO(30X40X0,80) COISAS (PRETO E TIFFANY)",
+        "unitsPerPackage": 50,
+        "productId": "Ua1H5DgiobOQCsRcp1U6",
+        "unitPrice": 19
+      },
+      {
+        "productId": "Ld1Gu1HyhZ9NCvS3JSha",
+        "unitPrice": 19,
+        "quantity": 288,
+        "unitsPerPackage": 50,
+        "productName": "BV ROSA ESCURO(30X40X0,80) GRATIDÃO-T (PRETO E TIFFANY)",
+        "billingType": "pacote"
+      },
+      {
+        "unitPrice": 19,
+        "productId": "d3J7sLm03WBLxqoB47Pp",
+        "productName": "BV TIFFANY(30X40X0,80) GRATIDÃO-T (PRETO E ROSA)",
+        "billingType": "pacote",
+        "unitsPerPackage": 50,
+        "quantity": 265
+      },
+      {
+        "productId": "zyg5aTrVAIVMzQSgxkeI",
+        "unitPrice": 10.5,
+        "quantity": 444,
+        "productName": "BV BRANCA(20X30X0,80) PAI SEU DIA (PRETO E LARANJA)",
+        "billingType": "pacote",
+        "unitsPerPackage": 50
+      }
+    ],
+    "deliveryCode": "17764276510551",
+    "orderId": "1776427651055",
+    "date": "2026-06-13T19:33:01.281Z",
+    "gestaoClickId": "377644617",
+    "clientId": "ZrLEJIZcYd436S9y5jlG",
+    "id": "VRM0H50Ix1KkZ4nz0KR0"
+  },
+  {
+    "clientId": "l6HidjJoH0o74I5fcYWi",
+    "correctedAt": "2026-06-12T15:09:36.450Z",
+    "deliveryCode": "214748364731",
+    "deliverySeq": 1,
+    "orderId": "2147483647-3",
+    "totalValue": 17216,
+    "gestaoClickId": "376990053",
+    "items": [
+      {
+        "productId": "LoFXNPJuS8Aas5KqM44b",
+        "productName": "BV PRETA (40X50X0,10) (AQUI DENTRO ) (DOURADO)",
+        "unitPrice": 32.5,
+        "quantity": 19
+      },
+      {
+        "unitPrice": 32.5,
+        "productId": "e1D9hUx7VdOkf9mqvHNk",
+        "productName": "BV ROSE (40X50X0,10) COISAS PEQUENAS - (PRETO E TIFFANY)",
+        "quantity": 20
+      },
+      {
+        "unitPrice": 32.5,
+        "productId": "074beXe5sWTQidAumKaQ",
+        "productName": "BV ROSE (40X50X0,10) -AQUI DENTRO - ((PRETO))",
+        "quantity": 40
+      },
+      {
+        "quantity": 120,
+        "productName": "BV ROSE (30X40X0,10) LISA  (TRATADA )",
+        "productId": "dsRCvKK0HeNTKTZ5Uwnm",
+        "unitPrice": 20
+      },
+      {
+        "quantity": 80,
+        "productId": "ujmdOXhix2LLiHAGvM6A",
+        "productName": "BV BRANCA(40X50X0,10) GRATIDÃO-F ((PRETO))",
+        "unitPrice": 32.5
+      },
+      {
+        "productId": "PEWoFjpm2u9WbqTbCIcy",
+        "productName": "BV PRETA (30X40X0,10) GRATIDÃO-F (DOURADA)",
+        "unitPrice": 21.5,
+        "quantity": 138
+      },
+      {
+        "quantity": 146,
+        "unitPrice": 21.5,
+        "productId": "97Dbidhpkj4AQ1eFE0qK",
+        "productName": "BV PINK NEON(30X40X0,10) GRATIDÃO-F (PRETA)"
+      },
+      {
+        "quantity": 100,
+        "productId": "W57oCcrML7iQmoIlQ7gt",
+        "productName": "BV PINK NEON(40X50X0,10) GRATIDÃO-F (PRETO)",
+        "unitPrice": 32.5
+      },
+      {
+        "quantity": 9,
+        "unitPrice": 32.5,
+        "productId": "delitem-1781276934979",
+        "productName": "BV TRANSPARENTE (40X50X0,10) GRATIDÃO-F (DOURADO)"
+      }
+    ],
+    "clientName": "SGCL EMBALAGENS (GILVAN)",
+    "date": "2026-06-12T15:03:47.454Z",
+    "id": "vvNuBMapWVVot2l0EvwB"
+  },
+  {
+    "deliverySeq": 1,
+    "deliveryCode": "214748364721",
+    "orderId": "2147483647-2",
+    "correctedAt": "2026-06-11T13:27:19.871Z",
+    "clientId": "2U05MOkKI73obTLVMkEp",
+    "items": [
+      {
+        "quantity": 54,
+        "unitPrice": 19,
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "productId": "foj4VWlfiheQqLxguTlu"
+      }
+    ],
+    "clientName": "Embalagens Araujo & Silva LTDA (FERNANDO)",
+    "date": "2026-06-10T13:20:01.462Z",
+    "totalValue": 1026,
+    "gestaoClickId": "376373738",
+    "id": "3y03VAhPDGU75hKk1zOY"
+  },
+  {
+    "deliverySeq": 1,
+    "deliveryCode": "17764276510521",
+    "orderId": "1776427651052",
+    "correctedAt": "2026-06-10T13:12:21.275Z",
+    "clientId": "8eMZeGY9Q6f3ghgzu2zY",
+    "items": [
+      {
+        "quantity": 5111,
+        "unitPrice": 1.27,
+        "productId": "YNFcIzgVDhGURpuNVg9w",
+        "productName": "SACO CRISTAL(42X42X0,18) FINDER (REPETIÇÃO) (3 CORES)"
+      },
+      {
+        "quantity": 4500,
+        "unitPrice": 1.51,
+        "productId": "zP4S2zu960sMT0Gl1yBb",
+        "productName": "SACO CRISTAL(42X50X0,18) FINDER (REPETIÇÃO) (3 CORES)"
+      },
+      {
+        "quantity": 9223,
+        "unitPrice": 0.41,
+        "productName": "SACO CRISTAL(18X25X0,18) DRIVEWAY (PRETO)",
+        "productId": "lncxTNnMsqL7UHD3Qy4R"
+      },
+      {
+        "quantity": 6600,
+        "productName": "SACO CRISTAL(18X25X0,18) SOLO (AZUL BRANCO)",
+        "productId": "bYPzugvZeqe5E5ao7H7Y",
+        "unitPrice": 0.41
+      }
+    ],
+    "clientName": "Finder Industria",
+    "date": "2026-06-10T13:01:22.201Z",
+    "gestaoClickId": "376365702",
+    "totalValue": 19773.4,
+    "id": "LwKAzfW96lJUbcJyzrDQ"
+  },
+  {
+    "correctedAt": "2026-06-10T14:19:11.688Z",
+    "clientId": "4DRukFsiCClKjgnGyRX9",
+    "deliverySeq": 3,
+    "deliveryCode": "17764276510543",
+    "orderId": "1776427651054",
+    "totalValue": 3528,
+    "gestaoClickId": "376303819",
+    "items": [
+      {
+        "unitPrice": 0.6,
+        "productId": "BONAsBaway6u6gE8L8cO",
+        "productName": "BV BRANCA(40X50X0,10) COISAS (PRETO E ROSA )",
+        "quantity": 5880
+      }
+    ],
+    "date": "2026-06-09T22:36:56.177Z",
+    "clientName": "Ecommerce CDE (Casa das Embalagens)",
+    "id": "ZcgaNt7Bl1PyF3D88O0C"
+  },
+  {
+    "correctedAt": "2026-06-11T21:11:16.860Z",
+    "items": [
+      {
+        "productName": "BV BRANCA(40X50X0,10) COISAS (PRETO E ROSA )",
+        "unitPrice": 30,
+        "productId": "BONAsBaway6u6gE8L8cO",
+        "quantity": 120
+      },
+      {
+        "productId": "DXGgCeiEOrux2Hf5wNIP",
+        "productName": "BV BRANCA(15X20X0,10) GRATIDÃO-T (PRETO E VERMELHO)",
+        "unitPrice": 7.5,
+        "quantity": 225
+      },
+      {
+        "quantity": 121,
+        "productId": "VaF0b7m5AaXpMABLV6IR",
+        "unitPrice": 30,
+        "productName": "BV BRANCA(40X50X0,10) EU TE AMO (PRETO E VERMELHO)"
+      },
+      {
+        "productId": "NIX4MAlqyF61a8vDmjXM",
+        "unitPrice": 30,
+        "productName": "BV BRANCA(40X50X0,10) AMEI COMPREI (PRETO E VERMELHO)",
+        "quantity": 122
+      },
+      {
+        "unitPrice": 7.5,
+        "productName": "BV BRANCA(15X20X0,10) AMEI COMPREI (PRETO E VERMELHO)",
+        "productId": "8aaFojffXpn4URSpLvrw",
+        "quantity": 200
+      },
+      {
+        "productId": "hlFhWwCNAq7F1aGwcfb7",
+        "productName": "BV BRANCA(40X50X0,10) COISAS (PRETO E TIFFANY)",
+        "unitPrice": 30,
+        "quantity": 148
+      },
+      {
+        "unitPrice": 9.5,
+        "productName": "BV PINK NEON(20X30X0,10) GRATIDÃO-T (PRETO E TIFFANY)",
+        "productId": "gszZlbuzkgHrCQnXRvoF",
+        "quantity": 290
+      }
+    ],
+    "gestaoClickId": "376070057",
+    "date": "2026-06-09T12:52:12.847Z",
+    "clientId": "4DRukFsiCClKjgnGyRX9",
+    "orderId": "1776427651054",
+    "deliverySeq": 2,
+    "totalValue": 21272.5,
+    "deliveryCode": "17764276510542",
+    "clientName": "Ecommerce CDE (Casa das Embalagens)",
+    "id": "Wm1ATPEUz8rreO4YZgBf"
+  },
+  {
+    "totalValue": 2660,
+    "observation": "",
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "createdAt": "2026-06-15T21:10:16.472Z",
+    "items": [],
+    "isManual": true,
+    "id": "177642808-1",
+    "orderId": "Manual",
+    "date": "2026-06-09",
+    "clientId": "5MuHlShDsX7VIaqf284x"
+  },
+  {
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "totalValue": 2660,
+    "items": [
+      {
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "unitPrice": 19,
+        "unitsPerPackage": 50,
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "billingType": "pacote",
+        "quantity": 140
+      }
+    ],
+    "deliveryCode": "177642808-1",
+    "deliverySeq": 1,
+    "orderId": "177642808",
+    "date": "2026-06-08T15:40:50.590Z",
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "id": "h8GdvqL97cGtLcWKoA29"
+  },
+  {
+    "clientId": "7GLPDsxgrFjxtH4Eg3ED",
+    "totalValue": 1520,
+    "items": [
+      {
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "billingType": "pacote",
+        "quantity": 80,
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "unitPrice": 19,
+        "unitsPerPackage": 50
+      }
+    ],
+    "deliveryCode": "177642809-1",
+    "deliverySeq": 1,
+    "orderId": "177642809",
+    "date": "2026-06-08T15:39:54.569Z",
+    "clientName": "Alexsander (Casa das Embalagens)",
+    "id": "fmWl4B8njqDxLto2xlKn"
+  },
+  {
+    "clientId": "ZZXcJFkb2fudOfM4bmfs",
+    "orderId": "177642811",
+    "deliveryCode": "1776428111",
+    "deliverySeq": 1,
+    "gestaoClickId": "375815694",
+    "totalValue": 14531.36,
+    "date": "2026-06-08T14:23:56.999Z",
+    "clientName": "SOUZA COMPANY",
+    "items": [
+      {
+        "unitPrice": 25,
+        "productId": "agJMWObZGdNqi1VTHVUr",
+        "productName": "BV BRANCA(40X50X0,10) LISA (LISA)",
+        "quantity": 163,
+        "billingType": "unidade"
+      },
+      {
+        "billingType": "unidade",
+        "quantity": 76,
+        "productName": "BV PRETA (30X40X0,10) LISO (.)",
+        "productId": "1lKFmLRaC6u9scWsEIx3",
+        "unitPrice": 25
+      },
+      {
+        "productId": "H218fnWMgQm22ub764A1",
+        "unitPrice": 25,
+        "billingType": "unidade",
+        "quantity": 105,
+        "productName": "BV TRANSPARENTE (40X50X0,10) LISO"
+      },
+      {
+        "productId": "N3ygDie0ulHlqkF34Su0",
+        "unitPrice": 25,
+        "billingType": "unidade",
+        "quantity": 72,
+        "productName": "BV TRANSPARENTE(20X30X0,10) LISO"
+      },
+      {
+        "productId": "2Ax2GuVGriH6A5BH5KrS",
+        "unitPrice": 0.38,
+        "billingType": "unidade",
+        "quantity": 10872,
+        "productName": "BV AZUL (30X40X0,10) ALUTAL  (BRANCA )"
+      }
+    ],
+    "id": "IYnz7nbFY3iIEuPieIGD"
+  },
+  {
+    "clientId": "ANGFNQQuQHbhEquni9yT",
+    "date": "2026-06-01T17:34:55.068Z",
+    "orderId": "1776427651032",
+    "deliverySeq": 1,
+    "clientName": "DUNAS COMERCIO",
+    "items": [
+      {
+        "unitPrice": 0.14,
+        "productId": "4m7gKnmpN7DcFVVmLE5L",
+        "productName": "BV PRETA(15X20X0,10) GRATIDÃO-F (PRETA)",
+        "quantity": 3000
+      },
+      {
+        "quantity": 2000,
+        "productName": "BV PRETA(20X30X0,1) GRATIDÃO-T (DOURADA)",
+        "productId": "Q5nAWmbL0CZUhci1qMSf",
+        "unitPrice": 0.2
+      },
+      {
+        "unitPrice": 0.2,
+        "quantity": 2000,
+        "productName": "BV ROSE(20X30X0,10) GRATIDÃO-T (PRETA)",
+        "productId": "EBJX8grFc4SuUPBgkzgs"
+      },
+      {
+        "unitPrice": 0.2,
+        "productId": "gyeQJkO3X4RpBKPfldKC",
+        "productName": "BV BRANCA(20X30X0,10) GRATIDÃO-T (PRETA)",
+        "quantity": 2000
+      },
+      {
+        "productId": "n9xi1lpLzh2DjeVUGBl4",
+        "productName": "BV DOURADA (20X30X0,10) GRATIDÃO-T (PRETA)",
+        "quantity": 2000,
+        "unitPrice": 0.2
+      },
+      {
+        "unitPrice": 0.14,
+        "productId": "cJWm4FD4YRsd9eDPbcpW",
+        "productName": "BV BRANCA(15X20X0,10) GRATIDÃO-F (PRETA)",
+        "quantity": 3000
+      },
+      {
+        "unitPrice": 0.14,
+        "quantity": 3000,
+        "productName": "BV TRANSPARENTE(15X20X0,10) GRATIDÃO-T (PRETA)",
+        "productId": "TtH9u0jQWGW5IBvr6JEr"
+      },
+      {
+        "productId": "I9i08Lwg2BuZuVS7vZfz",
+        "productName": "BV DOURADA(15X20X0,10) GRATIDÃO-T (PRETA)",
+        "quantity": 3000,
+        "unitPrice": 0.14
+      },
+      {
+        "productId": "7VnJEJdKyDY5xPezcLiS",
+        "productName": "BV PINK NEON(20X30X0,10) GRATIDÃO-F (PRETA)",
+        "quantity": 2000,
+        "unitPrice": 0.2
+      },
+      {
+        "unitPrice": 0.2,
+        "productId": "xGx9KL9LI3GX97wjsjNg",
+        "quantity": 2000,
+        "productName": "BV TRANSPARENTE(20X30X0,10) GRATIDÃO-T (PRETA)"
+      },
+      {
+        "productId": "lvYHERDXXqYWRYkDyhAh",
+        "quantity": 3000,
+        "productName": "BV ROSE(15X20X0,10) GRATIDÃO-T (PRETA)",
+        "unitPrice": 0.14
+      },
+      {
+        "unitPrice": 0.14,
+        "productId": "vE4sFrylUHwpbo1aVSZo",
+        "productName": "BV PINK NEON(15X20X0,10) GRATIDÃO-T (PRETA)",
+        "quantity": 3000
+      }
+    ],
+    "deliveryCode": "1776427651032-1",
+    "totalValue": 4920,
+    "id": "1XYmjxIuJmNz4IC333L7"
+  },
+  {
+    "date": "2026-06-01T17:20:19.525Z",
+    "clientId": "pMLST6PtufiUbv4brxdo",
+    "items": [
+      {
+        "productName": "BV BRANCA(20X30X0,10) COISAS (PRETO E TIFFANY)",
+        "unitPrice": 0.19,
+        "productId": "vgnfH7F3IOsaWcOoTqiK",
+        "quantity": 19750
+      },
+      {
+        "quantity": 7500,
+        "productId": "0PUiCijOQCdr6VGBnUKh",
+        "unitPrice": 0.38,
+        "productName": "BV BRANCA(30X40X0,10) GRATIDÃO-T (PRETO E VERMELHO)"
+      },
+      {
+        "productId": "z43JaX86Jo6N9PAXaGV8",
+        "quantity": 10000,
+        "unitPrice": 0.19,
+        "productName": "BV BRANCA(20X30X0,10) GRATIDÃO-T (PRETO E VERMELHO)"
+      },
+      {
+        "unitPrice": 0.38,
+        "productName": "BV BRANCA(30X40X0,10) EU TE AMO (PRETO E VERMELHO)",
+        "productId": "uEMymVTm4CFjIb38yoU2",
+        "quantity": 7100
+      },
+      {
+        "productId": "hbjdpMxCJUWlJpYCYYJu",
+        "quantity": 8250,
+        "unitPrice": 0.38,
+        "productName": "BV BRANCA(30X40X0,10) AMEI COMPREI (PRETO E VERMELHO)"
+      },
+      {
+        "quantity": 11300,
+        "productId": "8fgK1YsEVkATbD7KZWoF",
+        "unitPrice": 0.19,
+        "productName": "BV BRANCA(20X30X0,10) AMEI COMPREI (PRETO E VERMELHO)"
+      },
+      {
+        "unitPrice": 0.38,
+        "productName": "BV BRANCA(30X40X0,10) COISAS (PRETO E VERMELHO)",
+        "quantity": 7400,
+        "productId": "1rvv6zUyqLV7m4QTBEF6"
+      },
+      {
+        "unitPrice": 0.19,
+        "productName": "BV BRANCA(20X30X0,10) COISAS (PRETO E VERMELHO)",
+        "quantity": 12000,
+        "productId": "vMNmBv10FZvJzHvU8H5x"
+      }
+    ],
+    "totalValue": 21574.5,
+    "deliveryCode": "1776427651054-1",
+    "deliverySeq": 1,
+    "orderId": "1776427651054",
+    "clientName": "CDE E-COMMERCE (CASA DAS EMBALAGENS)",
+    "id": "Z1jRnQ92vnzli4OKM5Mw"
+  },
+  {
+    "clientName": "SGCL EMBALAGENS (GILVAN)",
+    "deliveryCode": "1776427651051-1",
+    "totalValue": 14400,
+    "items": [
+      {
+        "productName": "BV PINK NEON (30X40X0,10) (GRATIDAO F) PRETA ",
+        "productId": "0D2QYamNvCblrYKZ50tk",
+        "unitPrice": 0.48,
+        "quantity": 10000
+      },
+      {
+        "productName": "BV PRETA ( 40X50X0,10) (GRATIDÃO F) DOURADA",
+        "quantity": 10000,
+        "unitPrice": 0.48,
+        "productId": "2010446148509"
+      },
+      {
+        "productName": "BV ROSE (30X40X0,10)(GRATIDAO T) PRETO ",
+        "productId": "CQuMcIsYCrH9o8ye2JJo",
+        "unitPrice": 0.48,
+        "quantity": 10000
+      }
+    ],
+    "deliverySeq": 1,
+    "date": "2026-05-28T11:33:03.776Z",
+    "orderId": "1776427651051",
+    "clientId": "l6HidjJoH0o74I5fcYWi",
+    "id": "86atamhchqmKwSEhWtuI"
+  },
+  {
+    "clientId": "l6HidjJoH0o74I5fcYWi",
+    "orderId": "1776427651050",
+    "date": "2026-05-28T11:32:19.174Z",
+    "items": [
+      {
+        "productName": "BV DOURADA(20X30X0,10) GRATIDÃO-F (PRETA)",
+        "unitPrice": 0,
+        "productId": "Gok5VVZQIUMRQeXtBwcu",
+        "quantity": 3000
+      },
+      {
+        "unitPrice": 0,
+        "quantity": 3000,
+        "productId": "7VnJEJdKyDY5xPezcLiS",
+        "productName": "BV PINK NEON(20X30X0,1) GRATIDÃO-F (PRETO)"
+      },
+      {
+        "quantity": 3000,
+        "productId": "0GLQV8Fh8brCXLbMAU9K",
+        "unitPrice": 0,
+        "productName": "BV PINK NEON(20X30X0,10) GRATIDÃO-T (PRETO E TIFFANY)"
+      },
+      {
+        "productId": "3uU1CCs2GQ1lIf3Cjjia",
+        "unitPrice": 0,
+        "quantity": 3000,
+        "productName": "BV DOURADA(20X30X0,10) GRATIDÃO-T (PRETA)"
+      },
+      {
+        "unitPrice": 0,
+        "quantity": 2000,
+        "productId": "DyghuibEEzKEhyPGV6A3",
+        "productName": "BV BRANCA(20X30X0,10) AQUI DENTRO (PRETA)"
+      },
+      {
+        "productName": "BV ROSE(20X30X0,10) AQUI DENTRO (PRETO)",
+        "quantity": 3000,
+        "unitPrice": 0,
+        "productId": "898niJyF5Bm4p25wgTKR"
+      },
+      {
+        "productName": "BV PRETA (30X40X0,10) GRATIDÃO-F (DOURADA)",
+        "quantity": 5000,
+        "productId": "PEWoFjpm2u9WbqTbCIcy",
+        "unitPrice": 0
+      },
+      {
+        "productId": "Mc2BjzLwAZl1f5M7lrh2",
+        "quantity": 5000,
+        "unitPrice": 0,
+        "productName": "BV DOURADA(30X40X0,10) GRATIDÃO-F (PRETA)"
+      },
+      {
+        "productName": "BV PINK NEON(30X40X0,10) GRATIDÃO-F (PRETA)",
+        "unitPrice": 0,
+        "quantity": 5000,
+        "productId": "97Dbidhpkj4AQ1eFE0qK"
+      },
+      {
+        "unitPrice": 0,
+        "quantity": 3000,
+        "productId": "2gbADBoOkJyzl6T4uvPr",
+        "productName": "BV ROSE(30X40X0,10) GRATIDÃO-T (PRETO E TIFFANY)"
+      },
+      {
+        "unitPrice": 0,
+        "quantity": 4000,
+        "productId": "P01YOqTraufb32d0c8xH",
+        "productName": "BV VERMELHA(30X40X0,10) GRATIDÃO-T (PRETA)"
+      }
+    ],
+    "deliverySeq": 1,
+    "totalValue": 0,
+    "clientName": "SGCL EMBALAGENS (GILVAN)",
+    "deliveryCode": "1776427651050-1",
+    "id": "59EOz2T2Qx7dR3lqG90F"
+  },
+  {
+    "items": [
+      {
+        "productName": "BV PRETA (30X40X0,10) LISO (.)",
+        "quantity": 138,
+        "unitPrice": 27,
+        "productId": "1lKFmLRaC6u9scWsEIx3"
+      },
+      {
+        "unitPrice": 27,
+        "productId": "T40rqRkIdFJjR5vqDN3N",
+        "quantity": 116,
+        "productName": "BV BRANCA(36X48X0,10) LISO (.)"
+      },
+      {
+        "productName": "BV BRANCA(30X20X0,10) LISO  (.)",
+        "quantity": 129,
+        "unitPrice": 27,
+        "productId": "bpalT8KTv8x5xM3A0N90"
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,10) LISO",
+        "unitPrice": 27,
+        "quantity": 146,
+        "productId": "HO3L45kwSDiBUSoglWeG"
+      }
+    ],
+    "deliverySeq": 1,
+    "totalValue": 14283,
+    "clientName": "GENINHO",
+    "deliveryCode": "1776427651034-1",
+    "clientId": "RFh4zCAWd2PtSlTPXfYV",
+    "orderId": "1776427651034",
+    "date": "2026-05-27T15:12:35.941Z",
+    "id": "tanWxOrG58wMncfsktr4"
+  },
+  {
+    "deliverySeq": 1,
+    "items": [
+      {
+        "productName": "BV CRISTAL PP(23X45X0,60) EMPÓRIO DELICIA (PADRÃO)",
+        "productId": "u8X3mXFqNFKj5sTOxd2v",
+        "quantity": 16658,
+        "unitPrice": 0.25
+      },
+      {
+        "quantity": 29837,
+        "productId": "5GxoZrB72wNrsgyc7G2R",
+        "unitPrice": 0.21,
+        "productName": "BV CRISTAL PP(25X35X0,60) EMPÓRIO DELICIA (PADRÃO)"
+      }
+    ],
+    "totalValue": 10430.27,
+    "clientName": "GENINHO",
+    "deliveryCode": "177642775-1",
+    "clientId": "RFh4zCAWd2PtSlTPXfYV",
+    "orderId": "177642775",
+    "date": "2026-05-27T15:11:23.097Z",
+    "id": "iAix4VDlrM6AnOTteN3P"
+  },
+  {
+    "items": [
+      {
+        "productName": "SACO BRANCA REC(70X130X0,70) LISO (LISO)",
+        "unitPrice": 1.21,
+        "productId": "H7BRhtD3qA7c9JWhctqb",
+        "quantity": 250
+      }
+    ],
+    "deliverySeq": 1,
+    "totalValue": 302.5,
+    "clientName": "SPEC SQUEEZE IND.",
+    "deliveryCode": "177642782-1",
+    "clientId": "0LeBNJGWcLCEhW9jGdy5",
+    "orderId": "177642782",
+    "date": "2026-05-27T12:14:16.403Z",
+    "id": "hmiIy0iXefUiAGIeAaqz"
+  },
+  {
+    "clientId": "9rnkqcS3XrtMdStn9obO",
+    "orderId": "1776427651049",
+    "date": "2026-05-26T14:52:14.564Z",
+    "items": [
+      {
+        "productId": "8fgK1YsEVkATbD7KZWoF",
+        "unitPrice": 0.2,
+        "quantity": 3000,
+        "productName": "BV BRANCA(20X30X0,10) AMEI COMPREI (PRETO E VERMELHO)"
+      },
+      {
+        "unitPrice": 0.42,
+        "productId": "TinkbgP4QyZZLGhjO3eg",
+        "quantity": 3000,
+        "productName": "BV PRETA(30X40X0,10) AQUI DENTRO (DOURADA)"
+      },
+      {
+        "unitPrice": 0.64,
+        "productId": "sYQ06d8L1Dgt8ioxctWG",
+        "quantity": 3000,
+        "productName": "BV PINK NEON(30X40X0,10) AQUI DENTRO (PRETO)"
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,10) AMEI COMPREI (PRETO E VERMELHO)",
+        "productId": "hbjdpMxCJUWlJpYCYYJu",
+        "quantity": 2750,
+        "unitPrice": 0.42
+      },
+      {
+        "productName": "BV TIFFANY(30X40X0,10) GRATIDÃO-T (PRETA)",
+        "productId": "v60JS8yR7fw5WtSPVfM6",
+        "quantity": 2000,
+        "unitPrice": 0.42
+      },
+      {
+        "unitPrice": 0.2,
+        "productId": "1xMKHLU12FVLTuA6knn5",
+        "quantity": 2000,
+        "productName": "BV TIFFANY(20X30X0,10) GRATIDÃO-T (PRETA)"
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,10) GRATIDÃO-T (PRETA)",
+        "productId": "YxfBoUYNQC2LeL7s4PoU",
+        "quantity": 2050,
+        "unitPrice": 0.42
+      },
+      {
+        "unitPrice": 0.2,
+        "quantity": 3000,
+        "productId": "Q5nAWmbL0CZUhci1qMSf",
+        "productName": "BV PRETA(20X30X0,1) GRATIDÃO-T (DOURADA)"
+      },
+      {
+        "unitPrice": 0.2,
+        "quantity": 2000,
+        "productId": "gyeQJkO3X4RpBKPfldKC",
+        "productName": "BV BRANCA(20X30X0,10) GRATIDÃO-T (PRETA)"
+      },
+      {
+        "productName": "BV PRETA(30X40X0,10) GRATIDÃO-F (DOURADA)",
+        "productId": "JYjwVJlfNucFXPoqLfFy",
+        "unitPrice": 0.42,
+        "quantity": 3000
+      },
+      {
+        "productName": "BV PINK NEON(20X30X0,10) GRATIDÃO-T (PRETA)",
+        "unitPrice": 0.2,
+        "productId": "WpQrE3nNOsfN6qV2ecwK",
+        "quantity": 3000
+      },
+      {
+        "quantity": 4600,
+        "productId": "97Dbidhpkj4AQ1eFE0qK",
+        "unitPrice": 0.42,
+        "productName": "BV PINK NEON(30X40X0,10) GRATIDÃO-T (PRETA)"
+      }
+    ],
+    "deliverySeq": 1,
+    "totalValue": 11828,
+    "clientName": "FABIO LUIZ RAIMUNDO ",
+    "deliveryCode": "1776427651049-1",
+    "id": "IVZrNRqPDvxFGtQwf2Y0"
+  },
+  {
+    "orderId": "1776427651028",
+    "date": "2026-05-25T14:22:37.492Z",
+    "clientId": "TpMLWbxv2jLIP4kCmE6Z",
+    "clientName": "KM Modas",
+    "deliveryCode": "1776427651028-1",
+    "items": [
+      {
+        "productId": "WHyFXwnp7jnsYddv9VmB",
+        "quantity": 11107,
+        "unitPrice": 0.99,
+        "productName": "BV BRANCA (30x40+5|FUNDO|x0,15) KM MODAS"
+      }
+    ],
+    "deliverySeq": 1,
+    "totalValue": 10995.93,
+    "id": "10JOo17EFQPMShkcKn0B"
+  },
+  {
+    "totalValue": 10315.5,
+    "deliverySeq": 1,
+    "items": [
+      {
+        "productName": "BV AMARELA (30x40+5(FUNDO)x0,11) VERSÁTIL",
+        "unitPrice": 0.69,
+        "quantity": 14950,
+        "productId": "KJNzaWSxulYOSYCPSdZl"
+      }
+    ],
+    "clientName": "VERSATIL MODA (ANDRAVI JEANS)",
+    "deliveryCode": "1776427651026-1",
+    "clientId": "cbFe18xdTOt3WFKubiPT",
+    "date": "2026-05-25T14:18:30.157Z",
+    "orderId": "1776427651026",
+    "id": "z706RWADvfCVoT8yMSZH"
+  },
+  {
+    "clientName": "Evolution",
+    "deliveryCode": "1776427650998-1",
+    "totalValue": 5494.5,
+    "items": [
+      {
+        "quantity": 16650,
+        "unitPrice": 0.33,
+        "productId": "YkVqJRnteaAl7ofC5Xh5",
+        "productName": "SACO (17X27X0,18) (EVOLUTION) IMPRESSA 1"
+      }
+    ],
+    "deliverySeq": 1,
+    "date": "2026-05-25T14:17:50.669Z",
+    "orderId": "1776427650998",
+    "clientId": "pWIPQXTUEhR0Y5HPyLQX",
+    "id": "rDlEZX3O5G80XitkCzkE"
+  },
+  {
+    "clientId": "HA4z5VKJwVb99ejimMAG",
+    "date": "2026-05-25T12:55:48.705Z",
+    "orderId": "1776427651014",
+    "totalValue": 17069,
+    "items": [
+      {
+        "quantity": 1050,
+        "unitPrice": 8.42,
+        "productId": "j7w3aVMV22kaBocZsvpU",
+        "productName": "ENVELOPE (1,92x61+4x0,15) (IMPRESSO)"
+      },
+      {
+        "unitPrice": 7.48,
+        "productId": "OdpmvT7Q5gVRSVOsvJnR",
+        "quantity": 1100,
+        "productName": "ENVELOPE (1,92x61+4x0,15) (LISO)"
+      }
+    ],
+    "clientName": "Suelene",
+    "id": "7ZirhzNJ7DcarUBG0YV2"
+  },
+  {
+    "clientId": "PHbTPbn2qZ9fqnXp2AxR",
+    "items": [
+      {
+        "unitPrice": 0.32,
+        "productId": "Lav1d9jTKrNu6QNaMbIy",
+        "quantity": 10000,
+        "productName": "BV BRANCA (30x40x0,8) (COPA) (4 CORES)"
+      }
+    ],
+    "orderId": "1776427651029",
+    "date": "2026-05-20T13:33:46.555Z",
+    "totalValue": 3200,
+    "clientName": "DALPACK",
+    "id": "UaWPfwUyePKHPVFHwsix"
+  },
+  {
+    "clientId": "8eMZeGY9Q6f3ghgzu2zY",
+    "items": [
+      {
+        "productId": "W0T06Fo8WwDnEzDXTPrX",
+        "quantity": 3498,
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (17x25x0,18)",
+        "unitPrice": 0.41
+      }
+    ],
+    "orderId": "1776427651003",
+    "date": "2026-05-20T13:33:21.742Z",
+    "totalValue": 1434.1799999999998,
+    "clientName": "Finder Industria",
+    "id": "gLwvt7l9i4AWNbmuTOmV"
+  },
+  {
+    "clientId": "PHbTPbn2qZ9fqnXp2AxR",
+    "orderId": "1776427651006",
+    "items": [
+      {
+        "unitPrice": 16,
+        "quantity": 240,
+        "productName": "BV TIFFANY (30X40X0,8) (GRATIDAO ) (DALPACK) ROSA E PRETO 1",
+        "productId": "lskF5Kef1P8D9lqI2lqE"
+      }
+    ],
+    "date": "2026-05-20T13:33:04.342Z",
+    "totalValue": 3840,
+    "clientName": "DALPACK",
+    "id": "P62NrHgrFr52nbT1bv3f"
+  },
+  {
+    "id": "2115",
+    "date": "2026-05-20",
+    "orderId": "Manual",
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "observation": "",
+    "totalValue": 34116,
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "createdAt": "2026-06-15T20:48:49.540Z",
+    "items": [],
+    "isManual": true
+  },
+  {
+    "orderId": "1776427359246-902",
+    "clientName": "EMBALAGENS ARAUJO & SILVA LTDA",
+    "clientId": "2U05MOkKI73obTLVMkEp",
+    "totalValue": 49672,
+    "date": "2026-05-19T12:26:48.142Z",
+    "items": [
+      {
+        "productName": "BV DOURADA (30X40X0,10) (GRATIDÃO-F) (PRETA) (10.000)",
+        "productId": "manual",
+        "unitPrice": 24,
+        "quantity": 200
+      },
+      {
+        "productName": "BV DOURADA (20X30X0,10) (GRATIDÃO-F) (PRETA) (5.000)",
+        "productId": "manual",
+        "unitPrice": 12,
+        "quantity": 100
+      },
+      {
+        "quantity": 100,
+        "unitPrice": 35,
+        "productId": "manual",
+        "productName": "BV PINK NEON (40X50X0,10) (AQUI DENTRO TEM MUITO AMOR) (PRETO)"
+      },
+      {
+        "productId": "PRD-1776259831705-991",
+        "productName": "BV PINK NEON (30X40) (AQUI DENTRO TEM MUITO AMOR) (PRETO)",
+        "quantity": 100,
+        "unitPrice": 24
+      },
+      {
+        "productName": "BV PINK NEON (40X50X0,10) (AMEI COMPREI) (PRETO E TIFFANY)",
+        "productId": "2098301409101",
+        "quantity": 100,
+        "unitPrice": 35
+      },
+      {
+        "unitPrice": 24,
+        "quantity": 11,
+        "productId": "PRD-1776259832341-996",
+        "productName": "BV PINK NEON (30X40X0,10)(AMEI COMPREI)(PRETO E TIFFANY)"
+      },
+      {
+        "unitPrice": 35,
+        "quantity": 100,
+        "productId": "PRD-1776259832341-996",
+        "productName": "BV TIFFANY (40X50X0,10) (GRATIDÃO F) PRETO"
+      },
+      {
+        "quantity": 100,
+        "unitPrice": 12,
+        "productName": "BV DOURADA (20X30X0,10) (GRATIDÃO-F) (PRETA)",
+        "productId": "2051444412001"
+      },
+      {
+        "quantity": 100,
+        "unitPrice": 24,
+        "productId": "PRD-1776259833743-602",
+        "productName": "BV TIFFANY ( 30X40X0,10) ( GRATIDAO F) PRETO"
+      },
+      {
+        "productName": "BV TIFFANY (20X30X0,10) (GRATIDÃO F) PRETO",
+        "productId": "PRD-1776259833743-602",
+        "quantity": 100,
+        "unitPrice": 12
+      },
+      {
+        "unitPrice": 8,
+        "quantity": 100,
+        "productId": "PRD-1776259833743-602",
+        "productName": "BV TIFFANY (15X20X0,10) ( GRATIDAO F) PRETO"
+      },
+      {
+        "productId": "PRD-1776259833743-602",
+        "productName": "BV BRANCA (30X40X0,10)(COISAS PEQUENAS) PRETO E TIFFANY",
+        "quantity": 100,
+        "unitPrice": 24
+      },
+      {
+        "productName": "BV BRANCA ( 20X30X0,10) ( COISAS ) PRETO E TIFFANY",
+        "productId": "PRD-1776259833743-602",
+        "quantity": 100,
+        "unitPrice": 12
+      },
+      {
+        "productName": "BV BRANCA (15X20X0,10) (COISAS PEQUENAS TORNAM-SE GRANDES QUANDO FEITAS COM AMOR) (PRETO E TIFFANY)",
+        "productId": "PRD-1776259832341-996",
+        "quantity": 100,
+        "unitPrice": 8
+      },
+      {
+        "productName": "BV PRETA (30X40X0,10) (GRATIDÃO F) DOURADO (10.000)",
+        "productId": "manual",
+        "unitPrice": 24,
+        "quantity": 92
+      },
+      {
+        "productName": "BV ROSE (40X50X0,10) (GRATIDÃO F) PRETO (5.000)",
+        "productId": "manual",
+        "unitPrice": 35,
+        "quantity": 100
+      },
+      {
+        "unitPrice": 24,
+        "quantity": 100,
+        "productName": "BV ROSE (30X40X0,10) (GRATIDÃO F) PRETO (5.000)",
+        "productId": "manual"
+      },
+      {
+        "productId": "PRD-1776259832341-996",
+        "productName": "BV BRANCA (30X40X0,10) (GRATIDÃO-N) (PRETO ROSA TIFFANY)",
+        "quantity": 200,
+        "unitPrice": 24
+      },
+      {
+        "productId": "27",
+        "productName": "BV BRANCA (15X20X0,10) (GRATIDÃO-N) (PRETO ROSA TIFFANY)",
+        "unitPrice": 8,
+        "quantity": 100
+      },
+      {
+        "productName": "BV PRATA (30X40X0,10) (AQUI DENTRO TEM MUITO AMOR) (PRETO)",
+        "productId": "2011890996005",
+        "quantity": 200,
+        "unitPrice": 24
+      },
+      {
+        "quantity": 100,
+        "unitPrice": 12,
+        "productId": "2092561344509",
+        "productName": "BV PRATA (20X30X0,10) (AQUI DENTRO TEM MUITO AMOR) (PRETO)"
+      },
+      {
+        "unitPrice": 8,
+        "quantity": 100,
+        "productName": "BV PRATA (15X20X0,10) (AQUI DENTRO TEM MUITO AMOR) (PRETA)",
+        "productId": "2065736753208"
+      }
+    ],
+    "id": "PIOTK0putjVQOFceINqZ"
+  },
+  {
+    "totalValue": 8290,
+    "correctedAt": "2026-05-18T18:20:34.279Z",
+    "clientId": "8eMZeGY9Q6f3ghgzu2zY",
+    "orderId": "1776427651003",
+    "date": "2026-05-18T18:18:05.803Z",
+    "items": [
+      {
+        "quantity": 6000,
+        "unitPrice": 0.41,
+        "productId": "W0T06Fo8WwDnEzDXTPrX",
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (17x25x0,18)"
+      },
+      {
+        "unitPrice": 1.44,
+        "quantity": 2750,
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (40x50x0,18)",
+        "productId": "ES5Py6SmvqyrssYSLuBa"
+      },
+      {
+        "unitPrice": 1.87,
+        "quantity": 1000,
+        "productId": "bVlRePsxJRSDxWECpfxo",
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (40x65x0,18)"
+      }
+    ],
+    "clientName": "Finder Industria",
+    "id": "IioOHXash3I7nsxoPnCF"
+  },
+  {
+    "items": [
+      {
+        "productId": "d3J7sLm03WBLxqoB47Pp",
+        "quantity": 284,
+        "productName": "BV TIFFANY(30X40X0,80) GRATIDÃO-T (PRETO E ROSA)",
+        "unitPrice": 16
+      },
+      {
+        "quantity": 200,
+        "productId": "ZLuoJZIpFrzFhXNUBYGN",
+        "productName": "BV BRANCA(30X40X0,80) COPA (4 CORES)",
+        "unitPrice": 16
+      }
+    ],
+    "totalValue": 7744,
+    "clientId": "PHbTPbn2qZ9fqnXp2AxR",
+    "date": "2026-05-18T16:25:20.858Z",
+    "orderId": "1776427651044",
+    "clientName": "DALPACK",
+    "id": "jZqtYzJlZAQPdKWgpj3g"
+  },
+  {
+    "totalValue": 760,
+    "items": [
+      {
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "quantity": 40,
+        "unitPrice": 19
+      }
+    ],
+    "orderId": "1776427651038",
+    "clientId": "kl8FHed83gjihA1gthL4",
+    "date": "2026-05-18T15:51:08.938Z",
+    "clientName": "ANA PAULA CASA DAS EMBALAGENS",
+    "id": "PTiRzsCVQzkeuJQMWvFE"
+  },
+  {
+    "orderId": "1776427651039",
+    "date": "2026-05-18T15:50:52.882Z",
+    "clientId": "7GLPDsxgrFjxtH4Eg3ED",
+    "totalValue": 760,
+    "items": [
+      {
+        "quantity": 40,
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "unitPrice": 19
+      }
+    ],
+    "clientName": "ALEXSANDER ARAUJO EMBALAGENS",
+    "id": "lowMdk9kIwo8qz0pCeCI"
+  },
+  {
+    "totalValue": 2432,
+    "items": [
+      {
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "quantity": 128,
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "unitPrice": 19
+      }
+    ],
+    "orderId": "1776427651040",
+    "clientId": "fePaJUvYENiTVLns9GrD",
+    "date": "2026-05-18T15:50:10.373Z",
+    "clientName": "FERNANDO",
+    "id": "QGhgEI59XewaZ6jBAoAR"
+  },
+  {
+    "clientName": "CDE E-COMMERCE (CASA DAS EMBALAGENS)",
+    "date": "2026-05-18T15:49:44.199Z",
+    "clientId": "pMLST6PtufiUbv4brxdo",
+    "orderId": "1776427651041",
+    "items": [
+      {
+        "unitPrice": 19,
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "quantity": 200,
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)"
+      }
+    ],
+    "totalValue": 3800,
+    "id": "YdSSxXWuOb0m0RC46TCN"
+  },
+  {
+    "clientName": "4FOOD PRINT LTDA",
+    "orderId": "1776427651042",
+    "clientId": "rYs5LrQIDcM8w4bGWXog",
+    "date": "2026-05-18T15:49:28.566Z",
+    "totalValue": 1140,
+    "items": [
+      {
+        "unitPrice": 19,
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "quantity": 60
+      }
+    ],
+    "id": "MSGPATY7DE1CVpyeuxtD"
+  },
+  {
+    "clientName": "JUNINHO (EMBALAGENS BRAS)",
+    "items": [
+      {
+        "quantity": 73,
+        "productName": "BV TIFFANY(30X40X0,10) AQUI DENTRO (PRETA)",
+        "productId": "2vJUZQ7cJeOJQBmJ2eCw",
+        "unitPrice": 19
+      },
+      {
+        "unitPrice": 19,
+        "productName": "BV ROSE (30X40X0,10) GRATIDÃO-T (PRETO E TIFFANY)",
+        "productId": "PdeMPJVo382aaWktfQNG",
+        "quantity": 40
+      },
+      {
+        "productName": "BV BRANCA(30X40X0,10) COPA (4 CORES)",
+        "quantity": 120,
+        "productId": "foj4VWlfiheQqLxguTlu",
+        "unitPrice": 19
+      },
+      {
+        "unitPrice": 30,
+        "productId": "H218fnWMgQm22ub764A1",
+        "quantity": 10,
+        "productName": "BV TRANSPARENTE (40X50X0,10) AQUI DENTRO (PRETA)"
+      },
+      {
+        "productId": "07wsNEVTntZBuiLAJ5RE",
+        "productName": "BV ROSE(30X40X0,10) COISAS (PRETO E TIFFANY)",
+        "quantity": 23,
+        "unitPrice": 19
+      },
+      {
+        "unitPrice": 30,
+        "productName": "BV ROSE(40X50X0,10) GRATIDÃO-F (PRETA)",
+        "productId": "1Pg8f9AFX6xZVThVQNZL",
+        "quantity": 32
+      },
+      {
+        "unitPrice": 19,
+        "quantity": 109,
+        "productName": "BV BRANCA(30X40X0,10) COISAS (PRETO E TIFFANY)",
+        "productId": "7a99iVaZUP0xpwNEmRg5"
+      },
+      {
+        "productName": "BV BRANCA(40X50X0,10) COISAS (PRETO E TIFFANY)",
+        "productId": "hlFhWwCNAq7F1aGwcfb7",
+        "quantity": 99,
+        "unitPrice": 30
+      },
+      {
+        "productId": "8Dn8QDD1mqmlu9aCQnis",
+        "quantity": 80,
+        "productName": "BV BRANCA(40X50X0,10) AQUI DENTRO (PRETA)",
+        "unitPrice": 30
+      },
+      {
+        "quantity": 102,
+        "productId": "PEWoFjpm2u9WbqTbCIcy",
+        "productName": "BV PRETA (30X40X0,10) GRATIDÃO-F (DOURADA)",
+        "unitPrice": 19
+      },
+      {
+        "productName": "BV PRETA(30X40X0,10) GRATIDÃO-T (DOURADA)",
+        "productId": "JYjwVJlfNucFXPoqLfFy",
+        "quantity": 111,
+        "unitPrice": 19
+      },
+      {
+        "productId": "TinkbgP4QyZZLGhjO3eg",
+        "quantity": 106,
+        "productName": "BV PRETA(30X40X0,10) AQUI DENTRO (DOURADA)",
+        "unitPrice": 19
+      },
+      {
+        "productId": "aZgnaeTtgthbiWNyirts",
+        "quantity": 54,
+        "productName": "BV TIFFANY(20X30X0,10) AMEI COMPREI (PRETO E ROSA)",
+        "unitPrice": 9.5
+      },
+      {
+        "unitPrice": 9.5,
+        "quantity": 60,
+        "productName": "BV PRETA(20X30X0,10) GRATIDÃO-F (DOURADA)",
+        "productId": "8Tb4auMm1bi4VRDjk4U4"
+      },
+      {
+        "unitPrice": 9.5,
+        "productName": "BV PRETA(20X30X0,1) GRATIDÃO-T (DOURADA)",
+        "productId": "Q5nAWmbL0CZUhci1qMSf",
+        "quantity": 80
+      },
+      {
+        "unitPrice": 9.5,
+        "productName": "BV BRANCA(20X30X0,10) GRATIDÃO-F (PRETA)",
+        "productId": "MycNb3z1D5LrDC28ws9V",
+        "quantity": 124
+      },
+      {
+        "productId": "z3mZZMOdyx7VCIRvXlJR",
+        "productName": "BV BRANCA (30X40X0,10) NAO DEIXE (PRETO E ROSA)",
+        "quantity": 20,
+        "unitPrice": 19
+      },
+      {
+        "productId": "3GuCIYrTsSmvyBAmRRrN",
+        "quantity": 23,
+        "productName": "BV BRANCA(30X40X0,10) GRATIDÃO-F (PRETA)",
+        "unitPrice": 19
+      },
+      {
+        "unitPrice": 19,
+        "quantity": 40,
+        "productId": "SFpblPk5aPXnLiKbw5AM",
+        "productName": "BV BRANCA(30X40X0,10) AQUI (PRETA)"
+      },
+      {
+        "unitPrice": 19,
+        "productId": "E1KsTeAWTHZ59ex0KmBO",
+        "productName": "BV TIFFANY (30X40X0,10) COISAS (PRETO E TIFFANY)",
+        "quantity": 20
+      },
+      {
+        "productId": "3GuCIYrTsSmvyBAmRRrN",
+        "quantity": 68,
+        "productName": "BV BRANCA(30X40X0,10) GRATIDÃO-F (PRETA)",
+        "unitPrice": 19
+      },
+      {
+        "unitPrice": 30,
+        "quantity": 42,
+        "productName": "BV TRANSPARENTE(40X50X0,10) GRATIDÃO-F (PRETA)",
+        "productId": "EicI5hq7EihFvxwwFFsF"
+      },
+      {
+        "unitPrice": 30,
+        "quantity": 70,
+        "productName": "BV BRANCA(40X50X0,10) GRATIDÃO-F (PRETA)",
+        "productId": "U9m7cHORiTzqGw5iHOsD"
+      },
+      {
+        "unitPrice": 30,
+        "quantity": 70,
+        "productName": "BV PRETA(40X50X0,10) GRATIDÃO-F (DOURADA)",
+        "productId": "fTbT6XIJne7S6RqOrOwU"
+      },
+      {
+        "productId": "0ecMGX5QuU9nMp8vHHbk",
+        "productName": "BV PRETA (40X50X0,10) GRATIDÃO-T (DOURADA)",
+        "quantity": 130,
+        "unitPrice": 30
+      }
+    ],
+    "totalValue": 35256,
+    "date": "2026-05-18T15:42:20.147Z",
+    "clientId": "oCIk7BqLGgTfYtl56HH5",
+    "orderId": "1776427651037",
+    "id": "CZYYNxdSGI0E9mX9aLis"
+  },
+  {
+    "date": "2026-05-15T16:42:12.486Z",
+    "totalValue": 5347.5,
+    "items": [
+      {
+        "quantity": 500,
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (17x25x0,18)",
+        "productId": "W0T06Fo8WwDnEzDXTPrX",
+        "unitPrice": 0.41
+      },
+      {
+        "productId": "bVlRePsxJRSDxWECpfxo",
+        "unitPrice": 1.87,
+        "quantity": 2750,
+        "productName": "SACO FINDER/(DRIVEWAY) (CRISTAL) (40x65x0,18)"
+      }
+    ],
+    "orderId": "1776427651003",
+    "clientId": "8eMZeGY9Q6f3ghgzu2zY",
+    "correctedAt": "2026-05-16T00:36:11.255Z",
+    "clientName": "Finder Industria",
+    "id": "sKoiiR9TaCBUlWtBlQX1"
+  },
+  {
+    "items": [
+      {
+        "productName": "BOCA VAZADA PRETA 40X50 RECICLADA",
+        "quantity": 1,
+        "productId": "JtCYH5LlTJTQJDeXUFT2",
+        "unitPrice": 55
+      },
+      {
+        "unitPrice": 55,
+        "productName": "BOCA VAZADA PRETA 30X40 RECICLADA",
+        "productId": "Q4unD4SkbpIO3B5i2Iak",
+        "quantity": 1
+      }
+    ],
+    "clientId": "DarlEMN219tIKIFgOyhd",
+    "clientName": "Gilvan",
+    "orderId": "1776427651025",
+    "date": "2026-05-12T15:05:50.276Z",
+    "totalValue": 110,
+    "id": "72TLuOJ5YaPzKWjqb6XW"
+  },
+  {
+    "date": "2026-05-12T15:00:37.018Z",
+    "totalValue": 22429,
+    "items": [
+      {
+        "unitPrice": 11,
+        "productId": "TxSrNMTAayE2jHsnZ0Gx",
+        "quantity": 1039,
+        "productName": "BV PRETA RECICLADA (25X35X0,10) LISA (207 PCT+1 c/4unid,)"
+      },
+      {
+        "quantity": 132,
+        "productName": "BOCA VAZADA PRETA 40X50 RECICLADA",
+        "productId": "JtCYH5LlTJTQJDeXUFT2",
+        "unitPrice": 55
+      },
+      {
+        "unitPrice": 55,
+        "quantity": 68,
+        "productName": "BOCA VAZADA PRETA 30X40 RECICLADA",
+        "productId": "Q4unD4SkbpIO3B5i2Iak"
+      }
+    ],
+    "orderId": "1776427651025",
+    "clientId": "DarlEMN219tIKIFgOyhd",
+    "clientName": "Gilvan",
+    "id": "8MhN1aKjDiEv1z9tlf6x"
+  },
+  {
+    "totalValue": 17215,
+    "date": "2026-05-12T14:43:56.813Z",
+    "orderId": "1776427651025",
+    "clientId": "DarlEMN219tIKIFgOyhd",
+    "clientName": "Gilvan",
+    "items": [
+      {
+        "quantity": 313,
+        "productName": "BOCA VAZADA PRETA 40X50 RECICLADA",
+        "productId": "JtCYH5LlTJTQJDeXUFT2",
+        "unitPrice": 55
+      }
+    ],
+    "id": "3iPIQYp1qah8zhzPp0Mj"
+  },
+  {
+    "orderId": "Manual",
+    "id": "giM4d2NHZEFQU6wpQJXj",
+    "clientName": "ALEXSANDER ARAUJO EMBALAGENS",
+    "observation": "",
+    "date": "2026-05-11",
+    "items": [],
+    "totalValue": 44.036,
+    "clientId": "7GLPDsxgrFjxtH4Eg3ED",
+    "isManual": true
+  },
+  {
+    "clientName": "Gilvan",
+    "orderId": "1776427651025",
+    "items": [
+      {
+        "productName": "BOCA VAZADA PRETA 40X50 RECICLADA",
+        "productId": "JtCYH5LlTJTQJDeXUFT2",
+        "unitPrice": 55,
+        "quantity": 70
+      },
+      {
+        "unitPrice": 55,
+        "productId": "Q4unD4SkbpIO3B5i2Iak",
+        "productName": "BOCA VAZADA PRETA 30X40 RECICLADA",
+        "quantity": 330
+      }
+    ],
+    "totalValue": 22000,
+    "date": "2026-05-08T14:04:52.905Z",
+    "id": "ELLfJ20SR3gMalhBr3pD"
+  },
+  {
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "id": "2103",
+    "date": "2026-05-07",
+    "orderId": "Manual",
+    "createdAt": "2026-06-15T20:44:49.325Z",
+    "items": [],
+    "isManual": true,
+    "observation": "",
+    "totalValue": 12112,
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)"
+  },
+  {
+    "orderId": "1776427650999",
+    "clientName": "Suelene",
+    "totalValue": 22624.3,
+    "items": [
+      {
+        "unitPrice": 1.38,
+        "quantity": 3130,
+        "productId": "uuj3VWQcTDz2Pn5LucbL",
+        "productName": "SACO 9850DK (SUELENE) (27x80+5x0,16)"
+      },
+      {
+        "unitPrice": 1.01,
+        "quantity": 3740,
+        "productId": "tjS2bFuWxNFh1LKkivyi",
+        "productName": "ENVELOPE 22+4x72x0,16 SUELENE"
+      },
+      {
+        "quantity": 2720,
+        "productId": "hYeTLTiRTUw5zNzCDYuE",
+        "productName": "SACO 9850TDS (SUELENE) (24x182+5x0,16)",
+        "unitPrice": 2.1
+      },
+      {
+        "unitPrice": 1.45,
+        "productName": "ENVELOPE 36+4x63x0,16 SUELENE",
+        "productId": "Ecl2af9YTYGdoUEX7Jn3",
+        "quantity": 3250
+      },
+      {
+        "unitPrice": 1.1,
+        "productId": "3sZ4bkvcHy7tzKieEhtn",
+        "productName": "ENVELOPE 29+4x59x0,16 SUELENE",
+        "quantity": 3730
+      }
+    ],
+    "date": "2026-05-06T19:02:52.742Z",
+    "id": "P15fz70snRH1d11BNqrC"
+  },
+  {
+    "id": "2098",
+    "date": "2026-05-06",
+    "orderId": "Manual",
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "observation": "",
+    "totalValue": 22888,
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "isManual": true,
+    "createdAt": "2026-06-15T20:44:22.619Z",
+    "items": []
+  },
+  {
+    "clientName": "DALPACK",
+    "items": [
+      {
+        "quantity": 434,
+        "productName": "BV BRANCA (15X20X0,8) (COISAS ) (DALPACK) PRETOE TIFFANY 1",
+        "unitPrice": 5.5,
+        "productId": "1CL5lvtsjDCQtj0chCto"
+      }
+    ],
+    "orderId": "1776427651006",
+    "date": "2026-05-05T20:12:15.804Z",
+    "totalValue": 2387,
+    "id": "AY1O7f2i8WsNvDTgkn7f"
+  },
+  {
+    "clientName": "Finder Industria",
+    "orderId": "1776427651002",
+    "items": [
+      {
+        "productName": "SACO FINDER (R) 3 CORES (42x50x0,18)",
+        "unitPrice": 1.51,
+        "productId": "0FZ9nfQjZ2NgUX0bXM0u",
+        "quantity": 2750
+      },
+      {
+        "productName": "SACO FINDER (R) (3 CORES) (42x65x0,18)",
+        "unitPrice": 1.96,
+        "productId": "okXhvavSj8iRbbhHu2Gu",
+        "quantity": 2326
+      }
+    ],
+    "date": "2026-05-04T16:02:25.987Z",
+    "totalValue": 8711.46,
+    "id": "eWKFFN8C87eWmL6AOGgr"
+  },
+  {
+    "orderId": "1776427651006",
+    "clientName": "DALPACK",
+    "totalValue": 11664,
+    "items": [
+      {
+        "unitPrice": 16,
+        "productId": "CzYfXu9C2Ud6A5kfD4RZ",
+        "productName": "BV TIFFANY (30X40X0,8) (COISAS ) (DALPACK) PRETO E TIFFANY",
+        "quantity": 266
+      },
+      {
+        "unitPrice": 8,
+        "productName": "BV PINK NEON (20X30X0,8) (COISAS ) (DALPACK) PRETO E TIFFANY ",
+        "productId": "4qi0JSN9xBG1jQEG2nnF",
+        "quantity": 460
+      },
+      {
+        "unitPrice": 8,
+        "productName": "BV PINK NEON ( 20X30X0,8) (GRATIDAO ) PRETOE TIFFANY 1",
+        "productId": "beHzq5H4uTDYg2qJ5iPT",
+        "quantity": 466
+      }
+    ],
+    "date": "2026-05-04T15:16:49.779Z",
+    "id": "KT7u1yojrO30himLWWGo"
+  },
+  {
+    "clientName": "ALEXSANDER ARAUJO EMBALAGENS",
+    "orderId": "1776427651009",
+    "items": [
+      {
+        "productName": "SACOLA (40x50x0,15) CRISTAL (LISA)",
+        "quantity": 100,
+        "productId": "m0wuzRUb2lC3KWHjXf0I",
+        "unitPrice": 29.5
+      },
+      {
+        "unitPrice": 29.5,
+        "productId": "8ASox8KGknIvuPeV63TD",
+        "quantity": 104,
+        "productName": "SACOLA (40x50x0,15) PRETA (LISA)"
+      }
+    ],
+    "totalValue": 6018,
+    "date": "2026-05-04T14:52:07.481Z",
+    "id": "8I0AnyFJckqf9A8WTvve"
+  },
+  {
+    "totalValue": 20854,
+    "clientName": "EMBALAGENS ARAUJO & SILVA LTDA",
+    "orderId": "1776427359246-902",
+    "items": [
+      {
+        "productId": "manual",
+        "unitPrice": 24,
+        "quantity": 108,
+        "productName": "BV PRETA (30X40X0,10) (GRATIDÃO F) DOURADO (10.000)"
+      },
+      {
+        "unitPrice": 35,
+        "quantity": 100,
+        "productName": "BV PRETA (40X50X0,10) (GRATIDÃO F) DOURADA (5.000)",
+        "productId": "manual"
+      },
+      {
+        "productId": "PRD-1776259832341-996",
+        "productName": "BV PINK NEON (30X40X0,10)(AMEI COMPREI)(PRETO E TIFFANY)",
+        "quantity": 89,
+        "unitPrice": 24
+      },
+      {
+        "unitPrice": 35,
+        "productName": "BV DOURADA (40X50X0,10) (GRATIDÃO-F) (PRETA)",
+        "quantity": 136,
+        "productId": "2022237750709"
+      },
+      {
+        "productId": "2011736307408",
+        "productName": "BV PRATA (40X50X0,10) (AQUI DENTRO TEM MUITO AMOR) (PRETO)",
+        "quantity": 126,
+        "unitPrice": 35
+      },
+      {
+        "unitPrice": 12,
+        "productName": "BV ROSE (20X30X0,10) (GRATIDÃO F) PRETO (2.000)",
+        "quantity": 140,
+        "productId": "manual"
+      },
+      {
+        "productId": "manual",
+        "unitPrice": 12,
+        "productName": "BV PRETA (20X30X0,10) (GRATIDÃO F) DOURADO (2.000)",
+        "quantity": 148
+      }
+    ],
+    "date": "2026-05-01T13:15:07.354Z",
+    "id": "V7bbRDtsf46e0zKTodLN"
+  },
+  {
+    "clientName": "DALPACK",
+    "totalValue": 11814,
+    "items": [
+      {
+        "productId": "1CL5lvtsjDCQtj0chCto",
+        "unitPrice": 5.5,
+        "quantity": 466,
+        "productName": "BV BRANCA (15X20X0,8) (COISAS ) (DALPACK) PRETOE TIFFANY 1"
+      },
+      {
+        "productId": "SUKt6U9lcBm9ucuHQe7x",
+        "unitPrice": 5.5,
+        "quantity": 946,
+        "productName": "BV TIFFANY (15X20X0,8) (COISAS ) (DALPACK) PRETO E ROSA 1"
+      },
+      {
+        "unitPrice": 16,
+        "productName": "BV BRANCA (30X40X0,8) (COISAS ) (DALPACK) PRETO E TIFFANY ",
+        "quantity": 253,
+        "productId": "lF7GnIhsSeKNgEAKBBku"
+      }
+    ],
+    "orderId": "1776427651006",
+    "date": "2026-05-01T13:13:23.874Z",
+    "id": "V4t6zxnEnkbvqcnjdPcW"
+  },
+  {
+    "date": "2026-04-30T14:18:11.649Z",
+    "totalValue": 2796,
+    "items": [
+      {
+        "quantity": 23300,
+        "productName": "BV BRANCA (15X20X0,8) (COISAS ) (DALPACK) PRETOE TIFFANY 1",
+        "unitPrice": 0.12,
+        "productId": "1CL5lvtsjDCQtj0chCto"
+      }
+    ],
+    "orderId": "1776427651000",
+    "clientName": "DALPACK",
+    "id": "AKane41otIHsqkWZklGU"
+  },
+  {
+    "totalValue": 34630,
+    "observation": "",
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "isManual": true,
+    "items": [],
+    "createdAt": "2026-06-15T20:43:47.162Z",
+    "id": "2096",
+    "orderId": "Manual",
+    "date": "2026-04-30",
+    "clientId": "5MuHlShDsX7VIaqf284x"
+  },
+  {
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "date": "2026-03-24",
+    "orderId": "Manual",
+    "id": "2041",
+    "isManual": true,
+    "items": [],
+    "createdAt": "2026-06-15T20:42:50.663Z",
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "observation": "",
+    "totalValue": 4200
+  },
+  {
+    "observation": "",
+    "totalValue": 1554,
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "createdAt": "2026-06-15T20:42:19.703Z",
+    "items": [],
+    "isManual": true,
+    "id": "2026",
+    "date": "2026-03-12",
+    "orderId": "Manual",
+    "clientId": "5MuHlShDsX7VIaqf284x"
+  },
+  {
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "totalValue": 5888.8,
+    "observation": "",
+    "isManual": true,
+    "createdAt": "2026-06-15T20:40:16.388Z",
+    "items": [],
+    "orderId": "Manual",
+    "date": "2026-02-25",
+    "id": "2003",
+    "clientId": "5MuHlShDsX7VIaqf284x"
+  },
+  {
+    "totalValue": "5888.80",
+    "orderId": "Manual",
+    "items": [],
+    "id": "2rR2gbnsC1djlfri5zCg",
+    "observation": "",
+    "clientId": "5MuHlShDsX7VIaqf284x",
+    "isManual": true,
+    "clientName": "Juninho (EMBALAGENS BRAS LTDA)",
+    "date": "2026-02-24"
+  }
+]
